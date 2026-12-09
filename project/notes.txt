@@ -1,0 +1,9 @@
+GitHub is a website for storing and sharing code online. It is built on Git, a version control system that saves snapshots of your project with commits. On GitHub, you can push your code to a repository, work with other people using branches and pull requests, and show your projects to others.
+
+An LLM (Large Language Model) is an AI model trained on huge amounts of text. It works by predicting the next token, a word or part of a word, based on probabilities. Examples are Gemini, Claude and GPT. You can use an LLM through a chat app or through an API with an API key.
+
+A neural network is a model made of layers of neurons. Each neuron multiplies its inputs by weights, adds a bias, and passes the result on. During training, the network compares its output with the correct label and adjusts the weights with backpropagation, so its predictions improve over time.
+
+AI (Artificial Intelligence) is the field of making computers do tasks that normally need human intelligence, like understanding language, recognizing images or making decisions. Machine learning, neural networks and LLMs are all parts of AI.
+
+Machine learning is a part of AI where computers learn patterns from data instead of following rules written by a programmer. A model is trained on examples, and then it can make predictions on new data. Common tools are Python libraries like Pandas and scikit-learn.
